@@ -1,5 +1,23 @@
 [
   {
+    "id": "prime-time-h",
+    "title": "Prime Time H",
+    "category": "Sport",
+    "role": "Montage vidéo · Carter Prod",
+    "description": "Basketball development : un film d’entraînement mêlant action, coaching et habillage graphique.",
+    "url": "https://drive.google.com/file/d/1J3jHvP8zxO8x4niBnmOQLPhVqXazySk2/view?usp=sharing",
+    "poster": "assets/prime-time-h.webp"
+  },
+  {
+    "id": "jakvador-coaching",
+    "title": "Jakvador Coaching",
+    "category": "Sport",
+    "role": "Montage vidéo · Carter Prod",
+    "description": "Préparation physique et coaching : un format court à l’énergie visuelle soutenue.",
+    "url": "https://drive.google.com/file/d/11zKGVOASGOuKNpODlT5KoGGkk0_PA50S/view?usp=sharing",
+    "poster": "assets/jakvador-coaching.webp"
+  },
+  {
     "id": "showreel",
     "title": "Showreel",
     "category": "Tous",
