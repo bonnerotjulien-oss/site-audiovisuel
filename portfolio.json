@@ -1,0 +1,11 @@
+[
+  {
+    "id": "showreel",
+    "title": "Showreel",
+    "category": "Tous",
+    "role": "Réalisation · captation · postproduction",
+    "description": "Une sélection de réalisations audiovisuelles.",
+    "url": "assets/showreel.mp4",
+    "poster": "assets/showreel-poster.jpg"
+  }
+]
